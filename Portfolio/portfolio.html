@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vivetha Kamaraj | Portfolio</title>
+    
+    
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+      integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N"
+      crossorigin="anonymous"
+    >
+   
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    >
+
+    <style>
+      
+      html {
+        scroll-behavior: smooth;
+      }
+
+    
+      .navbar {
+        font-family: "Times New Roman", Times, serif;
+        font-size: 1.3rem;
+        font-weight: bold;
+      }
+      .navbar-brand {
+        font-family: "Times New Roman", Times, serif;
+        font-size: 1.6rem;
+        color: #f39c12 !important;
+      }
+      .navbar-nav .nav-link {
+        color: white !important;
+        padding: 8px 15px;
+        transition: 0.3s ease;
+      }
+      .navbar-nav .nav-link:hover {
+        color: #f39c12 !important;
+        transform: scale(1.05);
+      }
+      .navbar-nav .nav-link.active {
+        color: #f39c12 !important;
+      
+        border-radius: 5px;
+      }
+      .navbar-nav li {
+        margin: 0 10px;
+      }
+      i {
+        margin-right: 5px;
+      }
+
+      .hero {
+        background: linear-gradient(135deg, #222, #444);
+        color: white;
+        text-align: center;
+        padding: 100px 20px;
+      }
+      .rounded-img {
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+        object-fit: cover;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+        margin-bottom: 20px;
+      }
+      .hero h1 {
+        font-size: 2.5rem;
+        margin-bottom: 10px;
+      }
+      .hero p {
+        font-size: 1.3rem;
+        color: #f1c40f;
+      }
+      .btn-custom {
+        margin-top: 20px;
+        background-color: #f39c12;
+        color: white;
+        border: none;
+        border-radius: 25px;
+        padding: 10px 25px;
+        transition: 0.3s;
+      }
+      .btn-custom:hover {
+        background-color: white;
+        color: #f39c12;
+        transform: scale(1.05);
+      }
+
+ 
+      #AboutMe {
+        padding: 60px 0;
+      }
+      #AboutMe h2 {
+        font-family: "Times New Roman", Times, serif;
+        font-weight: bold;
+        text-align: left;
+      }
+      .line {
+        width: 90px;
+        border: none;
+        height: 2px;
+        background-color: black;
+        margin: 10px 0 20px;
+      }
+      .line1{
+        width:50px;
+        border:none;
+        height:2px;
+        background-color:black;
+        margin:10px 0 20px;
+      }
+      .h2 {
+        font-size: 1.5rem;
+        color: #333;
+      }
+      .c1 {
+        font-size: 1.1rem;
+        line-height: 1.8;
+        color: #555;
+      }
+      .featuresbox{
+                width:250px;
+                height:150px;
+                background-color:white;
+                box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+                border-radius:5%;
+                padding:0px;
+                position:relative;
+                bottom:0px;
+                margin:0px;
+                text-align:center;
+      }
+      .fetures{
+                width:100%;
+            }
+      footer {
+        background-color: #222;
+        color: white;
+        text-align: center;
+        padding: 15px 0;
+        margin-top: 40px;
+      }
+      .container1 {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 25px;
+        margin-top: 40px;
+      }
+
+      .card {
+        position: relative;
+        width: 130px;
+        height: 130px;
+        background: #fff;
+        border-radius: 15px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        overflow: hidden;
+        text-align: center;
+      }
+
+      .card img {
+        width: 70px;
+        height: 70px;
+        object-fit: contain;
+        transition: opacity 0.3s ease;
+      }
+
+      .card-text {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        color: #333;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+      }
+
+      .card-text h5 {
+        margin: 0;
+        font-size: 16px;
+        font-weight: 700;
+      }
+
+      .card-text p {
+        margin: 5px 0 0;
+        font-size: 14px;
+        color: #555;
+      }
+
+      .card:hover img {
+        opacity: 0;
+      }
+
+      .card:hover .card-text {
+        opacity: 1;
+      }
+
+      .card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+      }
+      .photo {
+            margin: -35px 0px 0px 90px;
+            display: flex-end;
+        }
+        .content {
+           
+            font-size: 1.5rem;
+            color:black;
+            text-indent: 50px;
+            font-family:'Times New Roman', Times, serif;
+            word-spacing: 4px;
+            text-decoration: none;
+            line-height: 1.2;
+            display: flex;
+        }
+        .container{
+         
+          justify-content: flex-end;
+        }
+          .contact-container{
+            height: 90vh;
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+        }
+        .contact-left{
+            display: flex;
+            flex-direction: column;
+            align-items: start;
+            gap:20px;
+
+        }
+        .contact-left-title h2{
+            font-weight: 600;
+            color:black;
+            font-size:40px;
+            margin-bottom: 5px;
+        }
+        .contact-left-title hr{
+            border: none;
+            width: 120px;
+            height: 5px;
+            background-color: black;
+            border-radius: 10px;
+            margin-bottom: 20px;
+
+        }
+        .contact-input{
+            width: 400px;
+            height: 50px;
+            border:seashell;
+            outline: black;
+            padding-left: 25px;
+            font-weight: 500;
+            color:black;
+            border-radius: 50px;
+        }
+        .contact-left textarea{
+            height: 140px;
+            padding-top:15px;
+            border-radius: 40px;
+            color:black;
+        }
+        .contact-input:focus{
+            border: 2px solid rgb(3, 3, 9);
+
+        }
+        .contact-input::placeholder{
+            color:black;
+        }
+        .contact-left button{
+            display: flex;
+            align-items: center;
+            padding:15px 30px;
+            font-size: 15px;
+            color:#fff;
+            gap:10px;
+            border: none;
+            border-radius: 50px;
+            background:linear-gradient(270deg,#ff994f,#fa6d8f);
+            cursor: pointer;
+        }
+         .features, .projects, .certificates {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            gap: 20px;
+          }
+
+          .feature, .project, .certificate {
+            background: #f4f4f4;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            max-width: 300px;
+            flex: 1 1 250px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+          }
+          section { padding: 50px 20px; }
+
+          .feature h3, .project h3, .certificate h3 { margin-bottom: 15px; color: #333; }
+          .feature p, .project p, .certificate p { color: #666; }
+        
+    </style>
+  </head>
+
+  <body>
+
+    <nav class="navbar sticky-top navbar-expand-lg navbar-dark bg-dark">
+      <a class="navbar-brand" href="#">Vivetha Kamaraj</a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-toggle="collapse"
+        data-target="#navbarNav"
+        aria-controls="navbarNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav nav-links">
+          <li class="nav-item">
+            <a class="nav-link" href="#home"><i class="bi bi-house"></i>Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#AboutMe"><i class="bi bi-person-vcard-fill"></i>About Me</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#skills"><i class="bi bi-lightning-charge-fill"></i>Skills</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#certificates">Certificates</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contact"><i class="bi bi-person-lines-fill"></i>Contact</a>
+          </li>
+          
+        </ul>
+      </div>
+    </nav>
+
+    
+    <section id="home" class="hero">
+      <div class="profile">
+        <img src="me.jpg" alt="Vivetha Kamaraj" class="rounded-img">
+      </div>
+      <h1>Hello, I'm <span style="color:#f39c12;">Vivetha Kamaraj</span></h1>
+      <p>Front-End Web Developer</p>
+      <a href="Vivetha K.pdf" class="btn btn-custom" download>Download Resume</a>
+    </section>
+
+  
+    <section id="AboutMe" class="container">
+      <h2>About Me</h2>
+      <hr class="line">
+      <p class="h2">I'm a Front-End Developer</p><br>
+      <p class="content" >
+        Aspiring Web Developer seeking an entry-level position to 
+        utilize my technical skills in HTML, CSS, JavaScript, and PHP.
+        Aiming to contribute to innovative projects while gaining hands-on experience 
+        in a fast-paced environment. <img src="frontend.png" class="photo">
+      </p>
+    </section>
+
+    <section id="skills" >
+      <center>
+          <h2>Skills</h2>
+      <hr class="line1">
+      
+      </center>
+      <center>
+        
+      <div class="container1">
+         <div class="card">
+      <img src="html.png" alt="">
+      <div class="card-text">
+        <h5>HTML</h5>
+        <table>
+          <tbody>
+              <tr>
+                <td>Advanced</td>
+              </tr>
+              <tr>
+                <td><span style="display: block; height:15px;
+              background-color: blue;border-radius: 10px;width:100px;"></span></td>
+              </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="CSS.png" alt="">
+      <div class="card-text">
+        <h5>CSS</h5>
+         <table>
+          <tbody>
+              <tr>
+                <td>Advanced</td>
+              </tr>
+              <tr>
+                <td><span style="display: block; height:15px;
+              background-color: blue;border-radius: 10px;width:100px;"></span></td>
+              </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="Js.png" alt="">
+      <div class="card-text">
+        <h5>JavaScript</h5>
+         <table>
+          <tbody>
+              <tr>
+                <td>Intermediate</td>
+              </tr>
+              <tr>
+                <td><span style="display: block; height:15px;
+              background-color: blue;border-radius: 10px;width:60px;"></span></td>
+              </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="C++.png" alt="">
+      <div class="card-text">
+        <h5>C++</h5>
+         <table>
+          <tbody>
+              <tr>
+                <td>Intermediate</td>
+              </tr>
+              <tr>
+                <td><span style="display: block; height:15px;
+              background-color: blue;border-radius: 10px;width:60px;"></span></td>
+              </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="Java.png" alt="">
+      <div class="card-text">
+        <h5>Java</h5>
+        <table>
+          <tbody>
+              <tr>
+                <td>Intermediate</td>
+              </tr>
+              <tr>
+                <td><span style="display: block; height:15px;
+              background-color: blue;border-radius: 10px;width:60px;"></span></td>
+              </tr>
+          </tbody>
+        </table>
+       
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="SQL.png" alt="">
+      <div class="card-text">
+        <h5>SQL</h5>
+        <table>
+          <tbody>
+              <tr>
+                <td>Beginner</td>
+              </tr>
+              <tr>
+                <td><span style="display: block; height:15px;
+              background-color: blue;border-radius: 10px;width:40px;"></span></td>
+              </tr>
+          </tbody>
+        </table>
+      </div>
+    </div> 
+        
+      </div>
+      </center>
+      
+      
+    </section>
+    
+    <center><h2>My Certificates</h2>
+    <hr class="line"></center>
+<section class="certificates" id="certificates">
+    <div class="certificate">
+      <h3>Web designing</h3>
+      <p>Completed  Web Development Course in Ayya Nadar Janaki Ammal college, sivakasi.</p>
+    </div>
+    <div class="certificate">
+      <h3>Python</h3>
+      <p>Programming in Python-NPTEL.</p>
+    </div>
+    <div class="certificate">
+      <h3>Indroduction of operating System</h3>
+      <p>Completed NPTEL in Idtroduction of OS.</p>
+    </div>
+  </section>
+ 
+  
+    <section id="contact">
+        <div class="contact-container">
+            <form action="https://api.web3forms.com/submit" method="POST" class="contact-left">
+                <div class="contact-left-title">
+                    <center><h3>Contact Us</h3></center>
+                    <hr class="line">
+                </div>
+                <input type="hidden" name="access_key" value="721f2d3e-db81-4626-9c8e-d2756868a140">
+                <input type="text" name="name"placeholder="your Name"class="contact-input" required>
+                <input type="email" name="email"placeholder="Your Email"class="contact-input" required>
+                <textarea name="message" placeholder="Contact"class="contact-input" ></textarea>
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+    </section>
+    <footer>
+      <p>&copy; 2025 Vivetha Kamaraj. All rights reserved.</p>
+      
+    <a href="https://www.linkedin.com/in/Vivetha Kamaraj" target="_blank"><i class="bi bi-linkedin"></i></a>
+    <a href="mailto:vivethakamaraj@gmail.com"><i class="bi bi-envelope-at-fill"></i></a>
+    </footer>
+
+    
+    <script>
+      const currentLocation = location.href;
+      const menuItem = document.querySelectorAll('.nav-links a');
+      menuItem.forEach(item => {
+        if (item.href === currentLocation) {
+          item.classList.add('active');
+        }
+      });
+    </script>
+
+   
+    <script
+      src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"
+      integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
+      crossorigin="anonymous">
+    </script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct"
+      crossorigin="anonymous">
+    </script>
+  </body>
+</html>
